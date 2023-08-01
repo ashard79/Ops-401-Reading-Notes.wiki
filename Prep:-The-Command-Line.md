@@ -1,0 +1,5 @@
+### The Command Line
+
+***
+
+Although having some experience with using the command line, the read gave me some more insight on the different ways the command line can be used. An example is learning about a few short cuts while file searching using the command line like the tilde(~) and the dotdot(..). With the tilde i can use this for a shortcut to my home directories. The dot dot i use as a reference to the parent directory. I also noticed when using the command line that the more one uses it, the more the user will become at navigating it, as i done personally from my start at 102 to the start of 401. The read also explained about hidden files and directories which i never knew about. I took the liberty of downloading the cheatsheet from the read so i can have another list to enhance my skills with the command line. 
