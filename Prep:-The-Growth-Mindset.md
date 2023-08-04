@@ -1,0 +1,5 @@
+### Prep Your Mindset
+
+***
+
+I honestly feel the mindset reminders within this prep work was very refreshing with understanding my own mindset and the work that i personally have to continue to work on. I really enjoyed the Angela Lee Duckworth video, as it compounded my very own personal thoughts in regards to the growth mindset. I am also a true believer in the power of applying effort while learning, as i've had multiple conversations with my own children into believing by simply applying more effort into their work, they can increase their chances on retaining the info and passing exams. Also speaking for myself, having a positive attitude taking the 401 course will be beneficial for me. I also took the bias self-assessment test scoring a 93. With me taking this, it gave me the areas i need to improve on with my personal biases. Overall i enjoyed the read and the videos as these gave me a insight of the mindset i will need to fully obtain to have a successful career in IT.
