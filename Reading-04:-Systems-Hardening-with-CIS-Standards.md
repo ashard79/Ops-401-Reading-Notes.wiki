@@ -18,4 +18,4 @@ CIS has produced and distributed free tools and solutions for enterprises of all
 
 3. How would you convince your manager that applying CIS Benchmarks could fast-track your organization’s compliance?
 
-I would inform my manager of the benifits in what the CIS Benchmarks would offer in regards to organization security compliance. I would shoe the seven core CIS Benchmarks and break down in detail how each could improve our security. 
+I would inform my manager of the benifits in what the CIS Benchmarks would offer in regards to organization security compliance. I would also show the seven core CIS Benchmarks and break down in detail how each could improve our security. I would give specific examples of other organizations that have successfully used CIS Benchmarks to streamline compliance efforts. Also recommend a trial run to demonstrate the effectiveness of the benchmarks and provide tangible results that can be shared with stakeholders.
